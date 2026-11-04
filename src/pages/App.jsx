@@ -45,11 +45,31 @@ function App() {
         <div className="hero-section">
           <img src={heroImg} alt="Photo Lucas Gosselin" className="hero-image" />
           <div id="about-me">
-            <h1>Lucas Gosselin</h1>
-            <h3>En recherche d'une entreprise dans lequel m'investir</h3>
-            <p>Étudiant en troisième année de développement informatique, je m'intéresse à la conception d'applications web et de jeux sous Unity. J'aime comprendre comment les choses fonctionnent en profondeur et transformer des idées en solutions concrètes à travers le code. Curieux et rigoureux, je cherche constamment à améliorer mes compétences et à relever de nouveaux défis techniques.</p>
-            <a href={cvPDF} className="bouton-cv" target="_blank" style={{ color: 'white' }}>Mon CV</a>
+            <h1>Lucas <span className='pink'>Gosselin</span></h1>
+            
+            <div className='whoAmI'>
+              <div className="info-row">
+                <span className="info-label">Spécialité</span>
+                <span>Dev FullStack et Backend</span>
+              </div>
+
+              <div className="info-row">
+                <span className="info-label">Localisation</span>
+                <span>Lille, France</span>
+              </div>
+
+              <div className="info-row">
+                <span className="info-label">Hobby</span>
+                <span>Developpement web, Game dev, informatique</span>
+              </div>
+            </div>
+
+            <a href={cvPDF} className="bouton-cv" target="_blank" >Voir mon CV</a>
           </div>
+        </div>
+
+        <div className='presentation'>
+        <p>Étudiant en troisième année de développement informatique, je m'intéresse à la conception d'applications web et de jeux sous Unity. J'aime comprendre comment les choses fonctionnent en profondeur et transformer des idées en solutions concrètes à travers le code. Curieux et rigoureux, je cherche constamment à améliorer mes compétences et à relever de nouveaux défis techniques.</p>
         </div>
 
         <div id="projets">

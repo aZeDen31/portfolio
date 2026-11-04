@@ -104,3 +104,23 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 }
+
+.pink{
+  color: #8B5CF6;
+}
+
+.whoAmI {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-family: monospace;
+}
+
+.info-row {
+  display: grid;
+  grid-template-columns: 155px 1fr;
+}
+
+.info-label {
+  color: #8B5CF6;
+}
