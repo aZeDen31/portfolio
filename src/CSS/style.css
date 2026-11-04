@@ -41,12 +41,30 @@ main {
     width: 80%;
     margin: auto;
     padding-bottom: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
 }
 
 p,
 h1 {
     color: white;
     line-height: 1.6;
+}
+
+.hero-fullscreen {
+    display: flex;
+    flex-direction: column;
+    min-height: calc(100dvh - 131px);
+}
+
+.scroll-wrapper {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 5%;
+
 }
 
 .hero-section {
@@ -91,7 +109,7 @@ h1 {
 .projectCard:hover {
     transform: translateY(-5px);
     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
-    border-color: rgba(75, 144, 255, 0.3);
+    border-color: #7C3AED;
 }
 
 .projectCard img {
@@ -131,17 +149,17 @@ h1 {
     border-radius: 50px;
     font-size: 0.8em;
     font-weight: 500;
-    background-color: #071530;
-    color: #4b90ff;
-    border: 1px solid rgba(75, 144, 255, 0.2);
+    background-color: rgba(139, 92, 246, 0.1);
+    color: #8B5CF6;
+    border: 1px solid rgba(139, 92, 246, 0.25);
     letter-spacing: 0.3px;
 }
 
 .btn-view-project {
     display: inline-block;
     background: transparent;
-    color: #4b90ff;
-    border: 1px solid rgba(75, 144, 255, 0.4);
+    color: #A855F7;
+    border: 1px solid #A855F7;
     border-radius: 8px;
     padding: 10px 16px;
     font-size: 0.95em;
@@ -154,10 +172,27 @@ h1 {
     box-sizing: border-box;
 }
 
-.btn-view-project:hover {
-    background-color: #4b90ff;
+.bouton-scroll {
+    background: white;
+    color: black;
+    border-radius: 50%;
+    border: none;
+    width: 44px;
+    height: 44px;
+    font-size: 0.95em;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+    margin-top: 100px;
+    box-sizing: border-box;
+    flex-shrink: 0;
+    align-self: center;
+}
+
+.btn-view-project:hover,
+.bouton-scroll:hover {
+    background-color: #A855F7;
     color: white;
-    border-color: #4b90ff;
+    border: none;
 }
 
 .btn-back {
@@ -526,7 +561,7 @@ h1 {
     }
 }
 
-.bouton-cv{
+.bouton-cv {
     display: inline-block;
     background-color: #8B5CF6;
     color: white;
@@ -535,4 +570,10 @@ h1 {
     margin-top: 15px;
     border-radius: 999px;
     text-decoration: none;
+}
+
+.title {
+    font-family: "Syne", sans-serif;
+    font-weight: bold;
+    font-size: 100px;
 }
