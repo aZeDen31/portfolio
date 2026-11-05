@@ -11,6 +11,8 @@ import godotSmall from '../projectsImg/Godot_small.png'
 import formaPlusSmall from '../projectsImg/FormaPlus_small.svg'
 import formaPlusMain from '../projectsImg/FormaPlus_main.png'
 
+import pollutionMain from '../projectsImg/Analyse_de_donnees.png'
+
 
 export const projectsData = [
     {
@@ -21,7 +23,7 @@ export const projectsData = [
         technologies: ["PHP", "Laravel", "MySQL", "CSS", "HTML", "Javascript"],
         mainImg: swiftShopMain,
         smallImg: swiftShopSmall,
-        video: "https://www.youtube.com/embed/QypXf01YQ0s?si=OdkVrmkHvKGps3j5",
+        video: "https://www.youtube.com/embed/_0lOllKfrsQ?si=-H3b7G05QBZ53SxP",
         lien: "https://github.com/aZeDen31/e-commerce-laravel"
     },
     {
@@ -32,7 +34,7 @@ export const projectsData = [
         technologies: ["React", "JavaScript", "Python", "Firebase/Firestore", "NoSQL", "Scraping", "OpenStreetMap"],
         mainImg: formaPlusMain,
         smallImg: formaPlusSmall,
-        video: "https://www.youtube.com/embed/McH7sn7SQVQ?si=m8MkFTVLMNCDeLju",
+        video: "https://www.youtube.com/embed/04UK10lIb4w?si=baca28IolvsL9RXo",
         lien: null
     },
     {
@@ -54,7 +56,18 @@ export const projectsData = [
         technologies: ["Godot", "GDScript"],
         mainImg: godotMain,
         smallImg: godotSmall,
-        video: "https://www.youtube.com/embed/57fjyg_9qNc?si=2DqX6Kq5f84BMP_R",
+        video: "https://www.youtube.com/embed/0A37ikT1NB4?si=7-nqKSnlvF5ZSldG",
+        lien: null
+    },
+    {
+        id: 5,
+        name: "Analyse de données",
+        descriptionCourte: "Projet d'application web d'analyse de données en python grace à Pandas et affichage via Matplotlib et Streamlit.",
+        description: "Ce projet m'a été demandé par un de mes professeurs. Il consistait en la réalisation d'une application web d'analyse de données en python grace à Pandas et affichage via Matplotlib et Streamlit. J'ai choisi un dataset .csv qui présentait la pollution dans les différents états indiens et j'ai du effectuer plusieurs analyses de données.\n\nPlusieurs graphiques étaient à créer : Un graphique en barre, un tableau avec des données calculées (moyenne, écart type etc.), un camembert avec les sources de pollutions principales etc.\n\nLa barre latérale permet de filtrer les états et le nombre d'entre eux qu'on veut afficher ainsi que les graphiques que l'on veut montrer ou non.",
+        technologies: ["Python", "Pandas", "Matplotlib", "Streamlit", "CSV"],
+        mainImg: pollutionMain,
+        smallImg: pollutionMain,
+        video: "https://www.youtube.com/embed/au3JNy_JUCg?si=I0eX6Lv8VHe6u0QA",
         lien: null
     }
 ]
