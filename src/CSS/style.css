@@ -6,11 +6,16 @@ body {
     margin: 0;
     padding: 0;
     background-color: #0B0E14;
+    font-family: 'JetBrains Mono', monospace;
 }
 
 #projets,
 #contact {
     scroll-margin-top: 100px;
+}
+
+#presentation {
+    scroll-margin: 150px;
 }
 
 
@@ -214,7 +219,6 @@ h1 {
     border-color: rgba(255, 255, 255, 0.3);
 }
 
-/* Vue détaillée du projet */
 .project-detail-main {
     width: 80%;
     max-width: 900px;
@@ -339,7 +343,7 @@ h1 {
 
 .contact-link i {
     font-size: 1.25em;
-    color: #4b90ff;
+    color: #8B5CF6;
     width: 20px;
     text-align: center;
 }
@@ -379,12 +383,12 @@ h1 {
 .form-group input:focus,
 .form-group textarea:focus {
     outline: none;
-    border-color: #4b90ff;
-    box-shadow: 0 0 0 3px rgba(75, 144, 255, 0.15);
+    border-color: #8B5CF6;
+    box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.2);
 }
 
 .btn-submit {
-    background-color: #4b90ff;
+    background-color: #8B5CF6;
     color: white;
     border: none;
     border-radius: 8px;
@@ -396,7 +400,7 @@ h1 {
 }
 
 .btn-submit:hover {
-    background-color: #3b82f6;
+    background-color: #7C3AED;
 }
 
 .btn-submit:active {
@@ -404,7 +408,7 @@ h1 {
 }
 
 .btn-submit:disabled {
-    background-color: rgba(75, 144, 255, 0.5);
+    background-color: rgba(139, 92, 246, 0.5);
     cursor: not-allowed;
 }
 
@@ -446,7 +450,7 @@ h1 {
 .btn-legal-link {
     background: transparent;
     border: none;
-    color: #4b90ff;
+    color: #8B5CF6;
     font-size: 1em;
     cursor: pointer;
     text-decoration: underline;
@@ -455,14 +459,14 @@ h1 {
 }
 
 .btn-legal-link:hover {
-    color: #3b82f6;
+    color: #A855F7;
 }
 
 .separator {
     color: #4B5563;
 }
 
-/* Mentions Légales Modal */
+/* Mentions LÃ©gales Modal */
 .legal-modal-overlay {
     position: fixed;
     top: 0;
@@ -525,7 +529,7 @@ h1 {
 }
 
 .legal-section h4 {
-    color: #4b90ff;
+    color: #8B5CF6;
     margin-top: 0;
     margin-bottom: 8px;
     font-size: 1.05em;
@@ -576,4 +580,134 @@ h1 {
     font-family: "Syne", sans-serif;
     font-weight: bold;
     font-size: 100px;
+}
+
+.presentation {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    background-color: #11141D;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-left: 3px solid #8B5CF6;
+    border-radius: 12px;
+    padding: 30px 36px;
+    margin: 60px 0;
+    position: relative;
+}
+
+.presentation::before {
+    content: '\201C';
+    position: absolute;
+    top: -18px;
+    left: 24px;
+    font-size: 5em;
+    color: #8B5CF6;
+    opacity: 0.25;
+    line-height: 1;
+    font-family: Georgia, serif;
+}
+
+.presentation p {
+    color: #D1D5DB;
+    font-size: 1.05em;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* Section Compétences */
+#skills {
+    scroll-margin-top: 100px;
+    margin-top: 60px;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+    margin-top: 30px;
+}
+
+.skill-card {
+    background-color: #11141D;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 14px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(139, 92, 246, 0.35);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.4), 0 0 20px rgba(139, 92, 246, 0.1);
+}
+
+.skill-card-header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.skill-card-header i {
+    font-size: 1.15em;
+    color: #8B5CF6;
+    background-color: rgba(139, 92, 246, 0.12);
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    border: 1px solid rgba(139, 92, 246, 0.2);
+}
+
+.skill-card-header h2 {
+    color: white;
+    font-size: 1.2em;
+    font-weight: 600;
+    margin: 0;
+}
+
+.skill-items {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+
+.skill-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 8px;
+    padding: 8px 12px;
+    transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.skill-item:hover {
+    background-color: rgba(139, 92, 246, 0.12);
+    border-color: rgba(139, 92, 246, 0.3);
+    transform: translateY(-2px);
+}
+
+.skill-item i {
+    font-size: 1.35em;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.skill-item span {
+    color: #E5E7EB;
+    font-size: 0.9em;
+    font-weight: 500;
+}
+
+.skill-item .unity-icon {
+    color: #FFFFFF;
 }

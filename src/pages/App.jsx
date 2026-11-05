@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react'
 import heroImg from '../assets/Selfie.jpg'
 import cvPDF from '../assets/CV Lucas Gosselin.pdf'
 import { projectsData } from '../data/projects.js'
+import { skillsData } from '../data/skills.js'
 
 import Header from '../components/header'
 import Project from './Project'
@@ -76,12 +77,36 @@ function App() {
           </div>
 
           <div className='scroll-wrapper'>
-            <a href="#projets"><button className='bouton-scroll'><i class="fa-solid fa-angle-down"></i></button></a>
+            <a href="#presentation"><button className='bouton-scroll'><i class="fa-solid fa-angle-down"></i></button></a>
           </div>
         </div>
 
-        <div className='presentation'>
-          <p>Étudiant en troisième année de développement informatique, je m'intéresse à la conception d'applications web et de jeux sous Unity. J'aime comprendre comment les choses fonctionnent en profondeur et transformer des idées en solutions concrètes à travers le code. Curieux et rigoureux, je cherche constamment à améliorer mes compétences et à relever de nouveaux défis techniques.</p>
+        <div className='presentation' id='presentation'>
+          <p>Depuis petit, l'informatique me passionne. Entouré de personnes proches de ce milieu, j'ai rapidement eu un ordinateur dans les mains et j'ai pu découvrir les joies de décortiquer, analyser et comprendre les systèmes informatiques et ce à la fois au niveau hardware que software. Joueur de jeux vidéos, mais aussi grand lecteur, j'ai construit ma culture et une partie de ma vie autour de ces deux piliers.</p>
+          <p>C'est au lycée que cette passion pour l'informatique est devenue une vocation. J'ai pu commencer à coder, apprendre les bases du HTML puis du python. Je suis rapidement tombé amoureux du développement, de cette sensation si particulière qu'on a quand on réussit à faire fonctionner un programme sur lequel on travaille depuis des heures.</p>
+          <p>Aujourd'hui, je suis un étudiant passionné de développement, et joueur compétitif de Smash Bros à mes heures perdues, je m'intéresse à la création d'applications web et de jeux sous Unity et Godot. Je cherche toujours à utiliser de nouvelles technologies et à relever de nouveaux défis techniques comme lors de mon stage en juin 2026 où j'ai pu avoir la liberté de choisir et d'implémenter les technologies que je jugeait nécessaire au projet auquel on m'avait assigné.</p>
+        </div>
+
+        <div id="skills" className="skills-section">
+          <h1>Technologies & Compétences</h1>
+          <div className="skills-grid">
+            {skillsData.map((category, idx) => (
+              <div key={idx} className="skill-card">
+                <div className="skill-card-header">
+                  <i className={category.icon}></i>
+                  <h2>{category.category}</h2>
+                </div>
+                <div className="skill-items">
+                  {category.skills.map((skill, sIdx) => (
+                    <div key={sIdx} className="skill-item">
+                      <i className={skill.iconClass}></i>
+                      <span>{skill.name}</span>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
         </div>
 
         <div id="projets">
