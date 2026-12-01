@@ -17,17 +17,6 @@ import pollutionMain from '../projectsImg/Analyse_de_donnees.png'
 export const projectsData = [
     {
         id: 1,
-        name: "SwiftShop",
-        descriptionCourte: "Plateforme de e-commerce avec Laravel.",
-        description: "SwiftShop est un projet de site e-commerce que j'ai réalisé en PHP avec Laravel. Il permet aux utilisateurs d'acheter et de vendre des produits.\nLes compétences sur lesquelles j'ai été évaluées étaient ma capacité à créer de A à Z un site e-commerce, ainsi que ma capacité à manipuler les bases de données.",
-        technologies: ["PHP", "Laravel", "MySQL", "CSS", "HTML", "Javascript"],
-        mainImg: swiftShopMain,
-        smallImg: swiftShopSmall,
-        video: "https://www.youtube.com/embed/_0lOllKfrsQ?si=-H3b7G05QBZ53SxP",
-        lien: "https://github.com/aZeDen31/e-commerce-laravel"
-    },
-    {
-        id: 2,
         name: "FormaPlus",
         descriptionCourte: "Application de gestion de formations pour les bénévoles de l'association Frequencies.",
         description: "Formaplus est une application web dont j'ai participé au développement pour les besoins de l'association Frequencies. Elle permet de récupérer et d'afficher les informations par rapport à différentes formations et webinaires de plusieurs sources différentes.\nLa partie frontend est faite en React et le scraping (récupération automatique des données sur les sites fournisseurs de formation) est fait en Python.\nC'est moi qui ai intégré la carte pour chaque formation disposant d'une adresse via OpenStreetMap, et j'ai traduit lesdites adresses en coordonnées GPS grâce à une API mise à disposition par le gouvernement.\nJ'ai réalisé ce projet dans le cadre de mon stage et il s'agit de la première fois que mon travail se trouve en production.",
@@ -36,6 +25,17 @@ export const projectsData = [
         smallImg: formaPlusSmall,
         video: "https://www.youtube.com/embed/04UK10lIb4w?si=baca28IolvsL9RXo",
         lien: null
+    },
+    {
+        id: 2,
+        name: "SwiftShop",
+        descriptionCourte: "Plateforme de e-commerce avec Laravel.",
+        description: "SwiftShop est un projet de site e-commerce que j'ai réalisé en PHP avec Laravel. Il permet aux utilisateurs d'acheter et de vendre des produits.\nLes compétences sur lesquelles j'ai été évaluées étaient ma capacité à créer de A à Z un site e-commerce, ainsi que ma capacité à manipuler les bases de données.",
+        technologies: ["PHP", "Laravel", "MySQL", "CSS", "HTML", "Javascript"],
+        mainImg: swiftShopMain,
+        smallImg: swiftShopSmall,
+        video: "https://www.youtube.com/embed/_0lOllKfrsQ?si=-H3b7G05QBZ53SxP",
+        lien: "https://github.com/aZeDen31/e-commerce-laravel"
     },
     {
         id: 3,

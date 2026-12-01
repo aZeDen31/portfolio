@@ -52,7 +52,7 @@ function App() {
               <div className='whoAmI'>
                 <div className="info-row">
                   <span className="info-label">Spécialité</span>
-                  <span>Dev FullStack et Backend</span>
+                  <span>Développement FullStack</span>
                 </div>
 
                 <div className="info-row">
@@ -62,7 +62,7 @@ function App() {
 
                 <div className="info-row">
                   <span className="info-label">Hobby</span>
-                  <span>Developpement web, Game dev, informatique</span>
+                  <span>Développement, jeux vidéo, lecture</span>
                 </div>
 
                 <div className="info-row">
@@ -112,24 +112,31 @@ function App() {
         <div id="projets">
           <h1>Mes Projets</h1>
           <div className="projects-grid">
-            {projectsData.map(project => (
-              <div key={project.id} className="projectCard">
-                <img src={project.smallImg} alt={project.name} />
-                <h2>{project.name}</h2>
-                <p>{project.descriptionCourte}</p>
-                <div className="tech-badges">
-                  {project.technologies.map((tech, index) => (
-                    <span key={index} className="tech-badge">{tech}</span>
-                  ))}
+            {projectsData.map(project => {
+              const isFeatured = project.id === 1;
+              return (
+                <div key={project.id} className={`projectCard ${isFeatured ? 'featured-project' : ''}`}>
+                  <div className="project-img-wrapper">
+                    <img src={project.smallImg} alt={project.name} />
+                  </div>
+                  <div className="project-info-wrapper">
+                    <h2>{project.name}</h2>
+                    <p>{project.descriptionCourte}</p>
+                    <div className="tech-badges">
+                      {project.technologies.map((tech, index) => (
+                        <span key={index} className="tech-badge">{tech}</span>
+                      ))}
+                    </div>
+                    <button
+                      onClick={() => setSelectedProject(project)}
+                      className={`btn-view-project ${isFeatured ? 'btn-view-featured' : ''}`}
+                    >
+                      Voir le projet
+                    </button>
+                  </div>
                 </div>
-                <button
-                  onClick={() => setSelectedProject(project)}
-                  className="btn-view-project"
-                >
-                  Voir le projet
-                </button>
-              </div>
-            ))}
+              );
+            })}
           </div>
         </div>
       </main>
